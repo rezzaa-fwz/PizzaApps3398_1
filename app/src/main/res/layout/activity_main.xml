@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:Appearance="@style/TextAppearance.AppCompat.Body2"
+        android:text="BIODATA MAHASISWA"
+        android:textAlignment="viewStart"
+        android:textSize="16sp"
+        app:layout_constrainBottom_toBottomOf="parent"
+        app:layout_constrainEnd_toEndOf="parent"
+        app:layout_constrainHorizontal_bias="0.095"
+        app:layout_constrainStart_toStartOf="parent"
+        app:layout_constrainTop_toTopOf="parent"
+        app:layout_constrainVertical_bias="0.106" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text = "Nama"
+        android:textAlignment="viewStart"
+        tools:layout_editor_absolutex="24dp"
+        tools:layout_editor_absoluteY="134dp"
+
+        />
+
+</LinearLayout>
